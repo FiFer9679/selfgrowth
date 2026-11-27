@@ -5,8 +5,6 @@
 - 仓库地址：https://github.com/FiFer9679/selfgrowth
 - 在线访问：https://fifer9679.github.io/selfgrowth/
 
-> 在线访问需先在仓库 `Settings → Pages` 中把 Source 设为 `Deploy from a branch`、分支选 `main`、目录选 `/ (root)`，保存后约 1 分钟生效。
-
 ## 页面结构
 
 | 页面 | 文件 | 内容 |
