@@ -2,6 +2,11 @@
 
 大学四年成长经历的记录网站。纯 HTML / CSS / JavaScript 实现，无需任何构建工具和框架依赖。
 
+- 仓库地址：https://github.com/FiFer9679/selfgrowth
+- 在线访问：https://fifer9679.github.io/selfgrowth/
+
+> 在线访问需先在仓库 `Settings → Pages` 中把 Source 设为 `Deploy from a branch`、分支选 `main`、目录选 `/ (root)`，保存后约 1 分钟生效。
+
 ## 页面结构
 
 | 页面 | 文件 | 内容 |
@@ -57,7 +62,7 @@ npx serve -p 8000
 
 ## Git 仓库说明
 
-本项目已初始化 Git 仓库并完成首次提交。常用操作：
+远程仓库：`origin` → https://github.com/FiFer9679/selfgrowth（分支 `main`）。常用操作：
 
 ```bash
 git status              # 查看改动
