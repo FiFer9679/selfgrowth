@@ -1,0 +1,8 @@
+# 系统与编辑器杂项
+Thumbs.db
+.DS_Store
+desktop.ini
+*.swp
+
+# 本地服务工具
+node_modules/

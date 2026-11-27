@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>联系方式 - 我的成长主页</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="logo">我的成长主页</a>
+    <ul class="nav-links">
+      <li><a href="index.html" data-page="index">首页</a></li>
+      <li><a href="study.html" data-page="study">学习记录</a></li>
+      <li><a href="skills.html" data-page="skills">技能展示</a></li>
+      <li><a href="projects.html" data-page="projects">项目展示</a></li>
+      <li><a href="contact.html" data-page="contact">联系方式</a></li>
+    </ul>
+  </nav>
+
+  <main class="container contact-wrap">
+    <h1>联系方式</h1>
+    <div class="contact-info">
+      <p>📮 邮箱：<a href="mailto:your-email@example.com">your-email@example.com（占位，请替换）</a></p>
+      <p>🐙 GitHub：<a href="https://github.com/【你的GitHub用户名】" target="_blank">github.com/【你的GitHub用户名】（占位，请替换）</a></p>
+    </div>
+
+    <!-- 交互元素：留言表单（前端校验示例） -->
+    <h2>给我留言</h2>
+    <form id="message-form" class="message-form" novalidate>
+      <div class="form-row">
+        <label for="f-name">称呼 *</label>
+        <input type="text" id="f-name" name="name" placeholder="怎么称呼你？" required>
+        <p class="error-msg hidden" id="err-name">请填写称呼（2–20 个字符）</p>
+      </div>
+      <div class="form-row">
+        <label for="f-email">邮箱 *</label>
+        <input type="email" id="f-email" name="email" placeholder="example@mail.com" required>
+        <p class="error-msg hidden" id="err-email">请填写正确的邮箱地址</p>
+      </div>
+      <div class="form-row">
+        <label for="f-msg">留言内容 *（至少 10 个字）</label>
+        <textarea id="f-msg" name="message" rows="5" placeholder="想说的话…" required></textarea>
+        <p class="error-msg hidden" id="err-msg">留言内容至少 10 个字</p>
+      </div>
+      <button type="submit" class="btn">提交留言</button>
+      <p class="form-success hidden" id="form-success">✅ 校验通过！（这是纯前端演示；接入后端后才能真正发送，见 README.md）</p>
+    </form>
+  </main>
+
+  <footer>
+    <p>© 2023–2027 【你的名字】 · 大学四年成长记录</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
