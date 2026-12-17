@@ -61,7 +61,16 @@ a:hover { color: var(--primary-dark); }
 .avatar { font-size: 4rem; margin-bottom: 12px; }
 .hero h1 { font-size: 2rem; margin-bottom: 10px; }
 .hero .name { color: var(--primary); }
-.hero .intro { color: var(--muted); max-width: 640px; margin: 0 auto 24px; }
+.hero .intro { color: var(--muted); max-width: 640px; margin: 0 auto 12px; }
+.hero-meta {
+  display: inline-block;
+  color: var(--primary);
+  background: #eef1ff;
+  padding: 4px 14px;
+  border-radius: 999px;
+  font-size: .88rem;
+  margin-bottom: 24px;
+}
 .hero-actions { display: flex; gap: 12px; justify-content: center; }
 
 .btn {
@@ -81,6 +90,24 @@ a:hover { color: var(--primary-dark); }
   border: 1px solid var(--primary);
 }
 .btn-outline:hover { background: #eef1ff; }
+
+/* ========== 关于我 ========== */
+.about {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 22px 24px;
+  margin-bottom: 24px;
+}
+.about h2 { font-size: 1.15rem; margin-bottom: 14px; }
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+}
+.about-item { display: flex; flex-direction: column; gap: 2px; }
+.about-label { color: var(--muted); font-size: .82rem; }
+.about-value { font-size: .96rem; }
 
 /* ========== 卡片网格 ========== */
 .container { max-width: 960px; margin: 0 auto; padding: 40px 20px; }
@@ -113,8 +140,8 @@ a:hover { color: var(--primary-dark); }
   border-radius: 8px;
   font-size: 1rem;
 }
-.year-tabs { display: flex; gap: 6px; flex-wrap: wrap; }
-.year-btn {
+.filter-tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+.filter-btn {
   padding: 8px 16px;
   border: 1px solid var(--border);
   background: #fff;
@@ -123,7 +150,8 @@ a:hover { color: var(--primary-dark); }
   font-size: .9rem;
   color: var(--muted);
 }
-.year-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+.filter-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+.result-count { color: var(--muted); font-size: .88rem; margin-bottom: 14px; }
 
 .study-item, .skill, .project {
   background: var(--card);
@@ -173,6 +201,15 @@ a:hover { color: var(--primary-dark); }
   border-radius: 8px;
   margin-top: 6px;
   display: block;
+}
+.evidence-placeholder {
+  margin-top: 6px;
+  padding: 14px 16px;
+  border: 1px dashed var(--border);
+  border-radius: 8px;
+  background: #fafbff;
+  color: var(--muted);
+  font-size: .86rem;
 }
 
 /* ========== 联系方式 ========== */

@@ -1,5 +1,5 @@
 // main.js - 全站共用脚本
-// 1) 导航高亮  2) 学习记录搜索/筛选  3) 留言表单前端校验
+// 1) 导航高亮  2) 学习记录搜索/类别筛选  3) 留言表单前端校验
 (function () {
   "use strict";
 
@@ -10,34 +10,36 @@
     if (a.getAttribute("href") === page) a.classList.add("active");
   });
 
-  /* ---------- 2. 学习记录：搜索 + 学年筛选 ---------- */
+  /* ---------- 2. 学习记录：关键词搜索 + 类别筛选 ---------- */
   var searchInput = document.getElementById("search-input");
   var studyItems = Array.prototype.slice.call(document.querySelectorAll(".study-item"));
   var noResult = document.getElementById("no-result");
+  var resultCount = document.getElementById("result-count");
 
   if (searchInput && studyItems.length) {
-    var currentYear = "all";
+    var currentCat = "all";
 
     function applyFilters() {
       var keyword = searchInput.value.trim().toLowerCase();
       var visibleCount = 0;
       studyItems.forEach(function (item) {
-        var matchYear = currentYear === "all" || item.dataset.year === currentYear;
+        var matchCat = currentCat === "all" || item.dataset.cat === currentCat;
         var matchKeyword = !keyword || item.textContent.toLowerCase().indexOf(keyword) !== -1;
-        var show = matchYear && matchKeyword;
+        var show = matchCat && matchKeyword;
         item.classList.toggle("hidden", !show);
         if (show) visibleCount++;
       });
+      if (resultCount) resultCount.textContent = "共 " + visibleCount + " 条记录";
       if (noResult) noResult.classList.toggle("hidden", visibleCount > 0);
     }
 
     searchInput.addEventListener("input", applyFilters);
 
-    document.querySelectorAll(".year-btn").forEach(function (btn) {
+    document.querySelectorAll(".filter-btn").forEach(function (btn) {
       btn.addEventListener("click", function () {
-        document.querySelectorAll(".year-btn").forEach(function (b) { b.classList.remove("active"); });
+        document.querySelectorAll(".filter-btn").forEach(function (b) { b.classList.remove("active"); });
         btn.classList.add("active");
-        currentYear = btn.dataset.year;
+        currentCat = btn.dataset.cat;
         applyFilters();
       });
     });
